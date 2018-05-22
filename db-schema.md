@@ -1,9 +1,9 @@
 The mcorpus database is comprised of these tables:
-* mcuser - Table of users allowed to access the member corpus.
-* mcuser_audit - Logs when an mcuser logs in or out along with the http request origin and request timestamp.
-* member - The primary member table comprised of the member primary key UUID, name and member status.
-* mauth - Related one table to the member table holding member PII (Personally Identifiable Information) related fields.  Namely: dob, ssn, email, phone, username and password.
-* member_audit - Logs when a member logs in or out along with the http request origin and request timestamp.
+* **mcuser** - Table of users allowed to access the member corpus.
+* **mcuser_audit** - Logs when an mcuser logs in or out along with the http request origin and request timestamp.
+* **member** - The primary member table comprised of the member primary key UUID, name and member status.
+* **mauth** - Related one table to the member table holding member PII (Personally Identifiable Information) related fields.  Namely: dob, ssn, email, phone, username and password.
+* **member_audit** - Logs when a member logs in or out along with the http request origin and request timestamp.
 
 The database can be divided into two 'sub-schemas':
 * mcuser sub-schema
