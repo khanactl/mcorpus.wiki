@@ -25,4 +25,6 @@ An mcuser_audit record is created when an mcuser does one of the following:
 * Issues a GraphQL query (TODO)
 
 ## member sub-schema
-This part of the mcorpus db schema holds the actual corpus of member data that is accessed through the GraphQL api.
+This part of the mcorpus db schema holds the actual corpus of member data that is accessed through the GraphQL api once an mcuser has logged in.
+
+![member sub-schema](https://github.com/khanactl/mcorpus/blob/master/mcorpus-doc/member-sub-schema.png)
