@@ -1,4 +1,3 @@
-# The Stack
 The project's main dependencies.
 * Netty 4.1.22.Final - [https://netty.io](https://netty.io)
 * Guava 21.0 - [https://github.com/google/guava](https://github.com/google/guava)
