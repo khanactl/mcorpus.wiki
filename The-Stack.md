@@ -8,3 +8,50 @@ The project's main dependencies.
 * Jackson 2.8.9 - [https://github.com/FasterXML/jackson](https://github.com/FasterXML/jackson)
 * nimbus-jose-jwt 5.5 - [https://connect2id.com/products/nimbus-jose-jwt](https://connect2id.com/products/nimbus-jose-jwt)
 * graphql-java 7.0 - [https://github.com/graphql-java/graphql-java](https://github.com/graphql-java/graphql-java)
+
+The project's complete list of dependencies by way of Maven:
+
+* com.tll:mcorpus-db:jar:1.2:compile
+* org.postgresql:postgresql:jar:42.2.1:compile
+* com.zaxxer:HikariCP:jar:2.7.5:compile
+* org.jooq:jooq:jar:3.10.5:compile
+* com.graphql-java:graphql-java:jar:7.0:compile
+* org.antlr:antlr4-runtime:jar:4.5.1:compile
+* com.graphql-java:java-dataloader:jar:2.0.2:compile
+* org.reactivestreams:reactive-streams:jar:1.0.1:compile
+* com.github.ben-manes.caffeine:caffeine:jar:2.6.2:compile
+* com.google.guava:guava:jar:21.0:compile
+* com.google.inject:guice:jar:4.1.0:compile
+* javax.inject:javax.inject:jar:1:compile
+* aopalliance:aopalliance:jar:1.0:compile
+* com.fasterxml.jackson.core:jackson-core:jar:2.8.9:compile
+* com.fasterxml.jackson.core:jackson-databind:jar:2.8.9:compile
+* com.fasterxml.jackson.core:jackson-annotations:jar:2.8.0:compile
+* com.nimbusds:nimbus-jose-jwt:jar:5.5:compile
+* net.minidev:json-smart:jar:2.3:compile
+* net.minidev:accessors-smart:jar:1.2:compile
+* org.ow2.asm:asm:jar:5.0.4:compile
+* com.github.stephenc.jcip:jcip-annotations:jar:1.0-1:compile
+* io.netty:netty-handler:jar:4.1.22.Final:compile
+* io.netty:netty-codec-http:jar:4.1.22.Final:compile
+* io.ratpack:ratpack-core:jar:1.5.4:compile
+* org.javassist:javassist:jar:3.19.0-GA:compile
+* com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.9.4:compile
+* com.fasterxml.jackson.datatype:jackson-datatype-guava:jar:2.9.4:compile
+* org.yaml:snakeyaml:jar:1.18:compile
+* com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.9.4:compile
+* com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.9.4:compile
+* io.ratpack:ratpack-exec:jar:1.5.4:compile
+* io.ratpack:ratpack-base:jar:1.5.4:compile
+* io.netty:netty-buffer:jar:4.1.22.Final:compile
+* io.netty:netty-transport-native-epoll:jar:linux-x86_64:4.1.22.Final:compile
+* io.ratpack:ratpack-guice:jar:1.5.4:compile
+* com.google.inject.extensions:guice-multibindings:jar:4.1.0:compile
+* io.ratpack:ratpack-hikari:jar:1.5.4:compile
+* org.slf4j:slf4j-api:jar:1.7.25:compile
+* org.apache.logging.log4j:log4j-api:jar:2.10.0:runtime
+* org.apache.logging.log4j:log4j-core:jar:2.10.0:runtime
+* org.apache.logging.log4j:log4j-slf4j-impl:jar:2.10.0:runtime
+* com.lmax:disruptor:jar:3.3.4:runtime
+* junit:junit:jar:4.12:test
+* org.hamcrest:hamcrest-core:jar:1.3:test
