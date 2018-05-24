@@ -1,4 +1,4 @@
-For every mcorpus GraphQL api request, the status of the JWT cookie is determined.  This dictates whether or not incoming http requests are allowed access to the mcorpus data.
+mcorpus authentication for GraphQL api requests is based on the validity of a JWT cookie.  mcorpus issues a JWT cookie upon successful mcuser login where a username and password is submitted.  Upon successful verification of the username and password, a JWT is generated and sent back to the http client as a **secure**, **http-only** cookie.  Then for every subsequent mcorpus GraphQL api request, the JWT cookie status is determined before any data is able to be fetched or mutated.
 
 The JWT status is one of the following:
  * **NOT_PRESENT_IN_REQUEST** - No JWT present in the received request.
