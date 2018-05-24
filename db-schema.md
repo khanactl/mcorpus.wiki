@@ -37,6 +37,6 @@ This part of the mcorpus db schema holds the actual corpus of member data that i
 ### member
 The primary member table comprised of the member primary key UUID, name and member status.
 ### muth
-Related one table to the member table holding member PII (Personally Identifiable Information) related fields.  Namely: dob, ssn, email, phone, username and password.
+Related one table to the member table holding member PII (Personally Identifiable Information) related fields.  Namely: dob, email, phone, username and password.
 ### member_audit
 Logs when a member logs in or out along with the http request origin and request timestamp.
