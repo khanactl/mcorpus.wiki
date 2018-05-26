@@ -7,4 +7,4 @@ A data flow diagram identifying all the key logical steps in the server handing 
 * [The mcuser logout process](https://github.com/khanactl/mcorpus/wiki/mcuser-logout_process)
 A data flow diagram identifying all the key logical steps in the server handing of an mcuser logout request. 
 * [The jwt status assessment process](https://github.com/khanactl/mcorpus/wiki/JWT-Status-Assessment-Process)
-A data flow diagram enumarating the steps involved to determine the status for the mcorpus JWT cookie in a incoming http request.
+A data flow diagram enumarating the steps involved to determine the status of the mcorpus JWT cookie in a incoming http request.
