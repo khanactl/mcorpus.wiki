@@ -1,13 +1,9 @@
 The project's main dependencies.
-* Netty 4.1.31.Final - [https://netty.io](https://netty.io)
-* Guava 21.0 - [https://github.com/google/guava](https://github.com/google/guava)
-* Ratpack 1.6.0-rc-2 - [https://github.com/ratpack/ratpack](https://github.com/ratpack/ratpack)
-* Postgres-jdbc-42.2.5 - [https://jdbc.postgres.org/](https://jdbc.postgres.org/)
-* HikariCP 3.2.0 - [https://github.com/brettwoolridge/HikariCP](https://github.com/brettwoolridge/HikariCP)
-* JooQ 3.10.5 - [https://www.jooq.org/](https://www.jooq.org/)
-* Jackson 2.9.7 - [https://github.com/FasterXML/jackson](https://github.com/FasterXML/jackson)
-* nimbus-jose-jwt 5.5 - [https://connect2id.com/products/nimbus-jose-jwt](https://connect2id.com/products/nimbus-jose-jwt)
 * graphql-java 11.0 - [https://github.com/graphql-java/graphql-java](https://github.com/graphql-java/graphql-java)
+* Ratpack 1.6.0-rc-2 - [https://github.com/ratpack/ratpack](https://github.com/ratpack/ratpack)
+* Netty 4.1.31.Final - [https://netty.io](https://netty.io)
+* JooQ 3.10.5 - [https://www.jooq.org/](https://www.jooq.org/)
+* nimbus-jose-jwt 5.5 - [https://connect2id.com/products/nimbus-jose-jwt](https://connect2id.com/products/nimbus-jose-jwt)
 
 The project's complete list of dependencies:
 
