@@ -1,4 +1,4 @@
-An encrypted and signed JWT in the form of a **secure**, **http-only** cookie is used to authenticate all incoming incoming GraphQL requests (/graphql).  Http clients are issued a JWT upon successful login by username and password.  /loginPage is the html form page from which POST login requests are made to /login.  Clients must login by username and password when no JWT cookie is present or when an existing one has expired.
+An encrypted and signed JWT in the form of a **secure**, **http-only** cookie is used to authenticate all incoming GraphQL requests (/graphql).  Http clients are issued a JWT upon successful login by username and password.  /loginPage is the html form page from which POST login requests are made to /login.  Clients must login by username and password when no JWT cookie is present or when an existing one has expired.
 
 A database stored procedure is used to verify username and password logins.  Refer to the [[mcorpus database schema|db-schema]] for database schema details.
 
