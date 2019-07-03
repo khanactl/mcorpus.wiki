@@ -1,3 +1,3 @@
 * [db schema](db-schema)
-* [The Java Stack](The-Stack)
+* [The Stack](The-Stack)
 * [JWT Authentication](JWT-Authentication)
