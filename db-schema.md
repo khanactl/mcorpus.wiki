@@ -9,7 +9,7 @@ The full DDL for the mcorpus database is [here](https://github.com/khanactl/mcor
 ## mcuser sub-schema
 The tables and db objects enabling user authentication for access to the mcorpus api.
 
-![mcuser sub-schema](https://github.com/khanactl/mcorpus/blob/master/mcorpus-doc/mcuser-sub-schema.png)
+![mcuser sub-schema](https://github.com/khanactl/mcorpus/blob/master/docs/mcuser-sub-schema.png)
 
 ### mcuser table
 Each mcuser record represents a pre-defined user that is allowed to access the mcorpus api.
@@ -32,7 +32,7 @@ User defined db type to constrain the allowed values for the `mcuser_audit.jwt_i
 ## member sub-schema
 This part of the mcorpus db schema holds the actual corpus of member data that is accessed through the GraphQL api once an mcuser has logged in.
 
-![member sub-schema](https://github.com/khanactl/mcorpus/blob/master/mcorpus-doc/member-sub-schema.png)
+![member sub-schema](https://github.com/khanactl/mcorpus/blob/master/docs/member-sub-schema.png)
 
 ### member
 The primary member table comprised of the member primary key UUID, name and member status.
