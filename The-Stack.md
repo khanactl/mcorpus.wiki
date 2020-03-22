@@ -6,8 +6,8 @@ The project's main dependencies.
 * nimbus-jose-jwt 8.10 - [https://connect2id.com/products/nimbus-jose-jwt](https://connect2id.com/products/nimbus-jose-jwt)
 
 The project's complete list of dependencies:
-`
-com.tll:mcorpus-gql:jar:0.9.27-SNAPSHOT
+
+```
 +- com.tll:mcorpus-db:jar:1.4.11:compile
 +- org.postgresql:postgresql:jar:42.2.11:compile
 +- com.zaxxer:HikariCP:jar:3.4.2:compile
@@ -79,4 +79,4 @@ com.tll:mcorpus-gql:jar:0.9.27-SNAPSHOT
 +- com.lmax:disruptor:jar:3.4.2:runtime
 \- junit:junit:jar:4.12:test
    \- org.hamcrest:hamcrest-core:jar:1.3:test
-`
+```
