@@ -17,7 +17,7 @@ The backend db stores every JWT issued along with its expiration date, blacklist
 
 The JWT claims used by the mcorpus GraphQL API are:
 * **issuer** - The host name of the GraphQL server (e.g.: https://www.mcorpus-aws.net)
-* **audience** - The client origin (the resolved IP address of the sourcing http request requestng JWT login)
+* **audience** - The client origin (the resolved IP address of the http request that generated the JWT)
 * **JwtId** - Randomly generated UUID
 * **subject** - The mcuser id (This claim binds the JWT to an mcuser held in the backend)
 * **issueTime** - The instant when the JWT was created
