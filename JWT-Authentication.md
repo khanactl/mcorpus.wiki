@@ -2,7 +2,7 @@ Clients are authenticated and managed using signed and encrypted JWTs (JWE) conf
 
 Clients login by username and password through the jwtLogin graphql mutation method.  When such login requests are successful, a signed and encrypted (opaque) JWT and its expiration date are returned in the graphql method response.  If unsuccessful, an error message is returned instead.
 
-The mcorpus backend tracks issued JWTs in a stateful manner at the database level.  JWTs statuses are cached in-memory at the application level for a configurable amount of time defaulting to 5 minutes.  By caching JWT statues we avoid having to issue costly jdbc calls to the backend for every incoming graphql request.
+The mcorpus backend tracks issued JWTs in a stateful manner at the database level.  JWT statuses are cached in-memory at the application level for a configurable amount of time defaulting to 5 minutes.  By caching JWT statues we avoid having to issue costly jdbc calls to the backend for every incoming graphql request.
 
 JWTs are strongly bound the client that generated the JWT by setting the JWT audience claim value to the "client origin" - the client's resolved IP address.  Client IP address are resolved in mcorpus graphql api according to this scheme:
 1. If the X-Forwarded-For http header is present use the first IP address in this http header value. 
