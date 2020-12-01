@@ -1,5 +1,5 @@
 The project's main dependencies.
-* graphql-java 15.0 - [https://github.com/graphql-java/graphql-java](https://github.com/graphql-java/graphql-java)
+* graphql-java 16.1 - [https://github.com/graphql-java/graphql-java](https://github.com/graphql-java/graphql-java)
 * Ratpack 1.8.0 - [https://github.com/ratpack/ratpack](https://github.com/ratpack/ratpack)
 * Netty 4.1.48.Final - [https://netty.io](https://netty.io)
 * jooQ 3.14.3 - [https://www.jooq.org/](https://www.jooq.org/)
@@ -8,7 +8,7 @@ The project's main dependencies.
 The project's complete list of dependencies:
 
 ```
-com.tll:mcorpus-gql:jar:0.9.32-SNAPSHOT
+com.tll:mcorpus-gql:jar:0.9.35-SNAPSHOT
 +- com.tll:mcorpus-db:jar:1.4.22-SNAPSHOT:compile
 +- org.postgresql:postgresql:jar:42.2.18:compile
 |  \- org.checkerframework:checker-qual:jar:3.5.0:compile
@@ -17,9 +17,9 @@ com.tll:mcorpus-gql:jar:0.9.32-SNAPSHOT
 |  \- org.reactivestreams:reactive-streams:jar:1.0.2:compile
 +- javax.xml.bind:jaxb-api:jar:2.3.1:compile
 |  \- javax.activation:javax.activation-api:jar:1.2.0:compile
-+- com.graphql-java:graphql-java:jar:15.0:compile
-|  +- org.antlr:antlr4-runtime:jar:4.7.2:compile
-|  \- com.graphql-java:java-dataloader:jar:2.2.3:compile
++- com.graphql-java:graphql-java:jar:16.1:compile
+|  +- com.graphql-java:java-dataloader:jar:2.2.3:compile
+|  \- org.antlr:antlr4-runtime:jar:4.8:runtime
 +- com.github.ben-manes.caffeine:caffeine:jar:2.8.6:compile
 |  \- com.google.errorprone:error_prone_annotations:jar:2.4.0:compile
 +- com.google.guava:guava:jar:29.0-jre:compile
